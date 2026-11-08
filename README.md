@@ -1,2 +1,2 @@
 # Opinions
-A list of adversaries in HTML, also referred to as my sh**list
+Just a bunch of boring, bureaucratic management resources
