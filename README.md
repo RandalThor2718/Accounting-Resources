@@ -1,2 +1,2 @@
-# Opinions
-Just a bunch of boring, bureaucratic management resources
+# Accounting Resources
+Just a bunch of boring, bureaucratic accounting resources
