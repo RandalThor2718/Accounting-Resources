@@ -1,2 +1,2 @@
 # Accounting Resources
-Just a bunch of boring, bureaucratic accounting resources
+Resources for all your accounting needs
